@@ -91,6 +91,25 @@ The SDK for RealSense depth cameras.
 
 For brushless joints, see [ODrive](https://github.com/odriverobotics/ODrive), [moteus](https://github.com/mjbots/moteus), [VESC](https://github.com/vedderb/bldc) and [SimpleFOC](https://github.com/simplefoc/Arduino-FOC), which are described in [Stage 2](02-electronics.md).
 
+## Open-source end-effectors
+
+These projects provide complete gripper or hand hardware, CAD, control code or combinations of all three. Start with a parallel gripper unless the task specifically needs finger dexterity.
+
+- [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100) - low-cost 3D-printable arm with an open gripper and LeRobot support.
+- [real-stanford/universal_manipulation_interface](https://github.com/real-stanford/universal_manipulation_interface) - open 3D-printable handheld gripper for demonstration collection.
+- [pollen-robotics/AmazingHand](https://github.com/pollen-robotics/AmazingHand) - open 3D-printable multi-finger hand with CAD and control software.
+- [leap-hand/LEAP_Hand_API](https://github.com/leap-hand/LEAP_Hand_API) - open low-cost dexterous hand design and control API.
+- [TheRobotStudio/HOPEJr](https://github.com/TheRobotStudio/HOPEJr) - open dexterous hand and humanoid hardware for larger 3D-printable builds.
+- [jess-moss/koch-v1-1](https://github.com/jess-moss/koch-v1-1) - open arm with a complete 3D-printable gripper and teleoperation follower.
+- [OpenBionics](https://openbionics.com/) - open prosthetic and robotic hand projects, including printable hand and control references.
+
+### Courses and references for end-effectors
+
+- [Modern Robotics: Manipulation](https://modernrobotics.org/) - grasp frames, constrained motion and manipulation planning.
+- [Underactuated Robotics](https://underactuated.csail.mit.edu/manipulation.html) - force closure, compliant manipulation and contact-rich grasping.
+- [LeRobot](https://github.com/huggingface/lerobot) - open examples for arm and gripper teleoperation, datasets and imitation learning.
+- [Dexterous manipulation resources](https://github.com/dexsuite/dex-retargeting) - open retargeting tools for mapping human fingers to robot hands.
+
 ## A sensible build order
 
 Begin with an SO-ARM100 or similar low-cost arm. Run its inverse kinematics from Stage 4, record demonstrations with LeRobot from Stage 8, and train a policy from Stage 7. Move to a mobile robot such as the TurtleBot 3 once you want to practise Stage 5 localisation and Stage 6 navigation on real hardware.

@@ -34,6 +34,33 @@ YOLO detection and segmentation models, practical for real-time detection on sma
 ### FoundationPose
 A recent humanoid grasping pipeline chains YOLOv8 training, SAM 3D reconstruction and FoundationPose tracking to perceive objects in real time on a Unitree G1 (search-confirmed). Search for the FoundationPose repository by name from NVIDIA when you reach this step.
 
+## Open-source image recognition and computer vision
+
+Use these tools to train and run object detection, classification, segmentation and pose models. Training and inference support differs by model; read the project licence before deployment.
+
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - YOLO training, validation and inference for detection, segmentation and pose.
+- [open-mmlab/mmdetection](https://github.com/open-mmlab/mmdetection) - open PyTorch object-detection and instance-segmentation training toolbox.
+- [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) - open detection and segmentation research framework.
+- [facebookresearch/segment-anything](https://github.com/facebookresearch/segment-anything) - open promptable segmentation model with image and video examples.
+- [NVlabs/FoundationPose](https://github.com/NVlabs/FoundationPose) - open model-based 6D object pose estimation and tracking.
+- [opencv/opencv](https://github.com/opencv/opencv) - open image processing, calibration, feature extraction and classical vision.
+- [isl-org/Open3D](https://github.com/isl-org/Open3D) - open RGB-D, point-cloud, mesh and 3D registration tools.
+- [PointCloudLibrary/pcl](https://github.com/PointCloudLibrary/pcl) - open C++ computer vision and point-cloud processing library.
+- [colmap/colmap](https://github.com/colmap/colmap) - open structure-from-motion, camera calibration and dense reconstruction.
+- [DepthAnything/Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) - open monocular-depth training and inference ecosystem.
+
+## Open-source voice recognition
+
+Voice recognition for a robot should be separated into automatic speech recognition, wake-word detection and command parsing. Run wake-word and command stages on the edge, and keep speech samples and transcripts under a defined privacy policy.
+
+- [openai/whisper](https://github.com/openai/whisper) - open ASR model training concepts and inference code with multiple model sizes.
+- [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) - fast Whisper inference with CTranslate2.
+- [ggerganov/whisper.cpp](https://github.com/ggerganov/whisper.cpp) - portable C/C++ Whisper inference for CPUs and embedded targets.
+- [huggingface/distil-whisper](https://github.com/huggingface/distil-whisper) - smaller, faster open Whisper-derived models and inference.
+- [coqui-ai/TTS](https://github.com/coqui-ai/TTS) - open speech-synthesis and voice-cloning training, though content and voice consent controls are essential.
+- [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) - open ASR and speech-translation training/inference framework.
+- [rhasspy/pocketsphinx](https://github.com/rhasspy/pocketsphinx) - open lightweight speech recognition suitable for constrained offline experiments.
+
 ## Point clouds and 3D
 
 Learn [Open3D](https://github.com/isl-org/Open3D) for point cloud processing and registration, and [PCL](https://github.com/PointCloudLibrary/pcl) if you work in C++ (both from memory). Depth models in file 10 give you dense depth from a single camera when you have no depth sensor.

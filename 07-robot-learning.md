@@ -81,6 +81,59 @@ Open models and code for general-purpose robot policies.
 ### [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T)
 A foundation model for humanoid robot skills.
 
+## Open-source embodied AI
+
+Embodied AI connects perception and language to actions on a physical or simulated robot. Prefer frameworks that expose both training and inference, because a model that only has sample inference code is not yet a reproducible training stack.
+
+- [huggingface/lerobot](https://github.com/huggingface/lerobot) - open datasets, teleoperation, training, policies and robot-device adapters; a practical end-to-end embodied-AI stack.
+- [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) - open humanoid foundation-policy code and pretrained variants, with Isaac integration.
+- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) - open pi0/pi0.5-style policy training and deployment code for robotic manipulation.
+- [openvla/openvla](https://github.com/openvla/openvla) - open 7B vision-language-action model with training and inference code.
+- [octo-models/octo](https://github.com/octo-models/octo) - open generalist robot policy for vision, language and robot actions.
+- [Genesis-Embodied-AI/Genesis](https://github.com/Genesis-Embodied-AI/Genesis) - open simulation platform for embodied-AI data generation and policy evaluation.
+- [RLinf/RLinf](https://github.com/RLinf/RLinf) - open infrastructure for RL and agentic training of embodied systems.
+
+## Open-source diffusion models for robotics
+
+Diffusion policies learn to denoise a sequence of future robot actions, rather than predicting one action with regression. Check the licence for each model or checkpoint before commercial use.
+
+- [real-stanford/diffusion_policy](https://github.com/real-stanford/diffusion_policy) - open training and inference for diffusion-based manipulation policies.
+- [huggingface/diffusers](https://github.com/huggingface/diffusers) - open training, fine-tuning and inference library for diffusion models.
+- [compvis/stable-diffusion](https://github.com/compvis/stable-diffusion) - open text-to-image research code and inference weights.
+- [facebookresearch/DiT](https://github.com/facebookresearch/DiT) - open Diffusion Transformer implementation and training code.
+- [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) - uses a diffusion-transformer action head in a humanoid policy stack.
+
+## Open-source ML for robotics
+
+- [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) - open environment API for RL and evaluation.
+- [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) - open PyTorch implementations for common RL training.
+- [isaac-sim/IsaacLab](https://github.com/isaac-sim/IsaacLab) - open GPU-accelerated robot training framework.
+- [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground) - open simulation and RL environments for locomotion and manipulation.
+- [huggingface/lerobot](https://github.com/huggingface/lerobot) - open imitation-learning, supervised fine-tuning and policy training/inference tools.
+- [openmmlab/mmdetection](https://github.com/open-mmlab/mmdetection) - open object-detection training and inference toolbox.
+- [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) - open YOLO detection and segmentation training and deployment.
+
+## Open base foundation models
+
+Foundation models are general pretrained bases for fine-tuning. Their model licences and release weights differ, so verify them separately.
+
+- [allenai/OLMo](https://github.com/allenai/OLMo) - openly released language-model weights, training data recipes and training code.
+- [facebookresearch/llama](https://github.com/facebookresearch/llama) - Llama model access and reference code; licences and approved usage apply.
+- [google/gemma_pytorch](https://github.com/google/gemma_pytorch) - reference implementations and pretrained Gemma weights subject to its model licence.
+- [EleutherAI/gpt-neox](https://github.com/EleutherAI/gpt-neox) - open framework for training decoder-only language models.
+- [NVIDIA/NeMo](https://github.com/NVIDIA/NeMo) - open framework for training and inference across language, speech and multimodal models.
+- [h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) - open chat and RAG stack for local foundation-model fine-tuning and inference.
+
+## Open RLHF, RLAIF and preference learning
+
+RLHF uses human preference data to train a reward model or directly optimise preferences. RLAIF replaces some human labels with model-generated feedback.
+
+- [huggingface/trl](https://github.com/huggingface/trl) - open preference, PPO, DPO and reward-model training with Hugging Face models.
+- [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) - open distributed RLHF framework for language models.
+- [CarperAI/trlx](https://github.com/CarperAI/trlx) - open reinforcement-learning-from-human-feedback library.
+- [allenai/RL4LMs](https://github.com/allenai/RL4LMs) - open research toolkit for reinforcement learning on language-model tasks.
+- [microsoft/DeepSpeed](https://github.com/microsoft/DeepSpeed) - distributed-training support for large policy and reward models.
+
 ## What to be able to do before moving on
 
 You should be able to train an agent on a Gymnasium task, explain reward, policy and value in plain words, and notice reward hacking when your agent finds an unintended shortcut. A good project is a simulated arm or walker trained with stable-baselines3.
