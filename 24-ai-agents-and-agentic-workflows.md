@@ -43,6 +43,30 @@ The reference collection of MCP servers and the best place to see how a tool ser
 
 Other frameworks you will meet are Google's Agent Development Kit, Agno, LlamaIndex agents, Mastra for TypeScript, and Microsoft Semantic Kernel. They solve the same problem with different trade-offs.
 
+## Courses and open models for single-function agents
+
+Use these resources when one agent owns one bounded function: search, CAD generation, code review, circuit analysis or one ROS operation.
+
+- [LangChain Academy](https://academy.langchain.com/) - courses on tool calling, retrieval, state and agent evaluations.
+- [Microsoft AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - open course and examples for core agent patterns.
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - small open framework for one agent or a handoff to a specialist.
+- [Hugging Face smolagents](https://github.com/huggingface/smolagents) - open, compact course-sized examples for code-writing and tool-using agents.
+- [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - open SDK for typed plugins and single-responsibility agent functions.
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - open framework for schema-constrained function agents and validated tool outputs.
+
+## Agentic AI for collective work
+
+Collective systems split a goal across planners, builders, reviewers or domain specialists, with state and handoffs between them.
+
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) - role-based crews with tasks and delegation.
+- [microsoft/autogen](https://github.com/microsoft/autogen) - open multi-agent conversations, tool use and human-in-the-loop workflows.
+- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) - collaborative software-team agents for requirements, design, implementation and review.
+- [camel-ai/camel](https://github.com/camel-ai/camel) - open research framework for role-playing and coordinated multi-agent societies.
+- [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) - graph-based orchestration for branching, retries and shared state across specialist agents.
+- [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) - open code-first agent framework for decomposing data and planning tasks.
+
+Start collective systems with a short workflow and explicit acceptance checks. For a robot, separate proposal, simulation, review and hardware-execution roles, and never let a collective agent bypass the safety gate in this file.
+
 ## Text-to-CAD
 
 The most successful approach so far is not to generate a mesh directly, but to have the model write CAD code, usually CadQuery, because code gives exact dimensions, can be edited, and fails loudly when it is wrong.

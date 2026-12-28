@@ -29,6 +29,19 @@ A small 93M-parameter generalist policy with a diffusion action head, trained on
 ### [Psi-Robot/Awesome-VLA-Papers](https://github.com/Psi-Robot/Awesome-VLA-Papers)
 A curated reading list of VLA papers organised by how they represent actions. Use it to keep up, because this field changes quickly.
 
+### Open VLA training and inference stack
+
+- [huggingface/lerobot](https://github.com/huggingface/lerobot) - open teleoperation, dataset conversion, VLA fine-tuning and robot deployment.
+- [openvla/openvla](https://github.com/openvla/openvla) - open model weights, training scripts and real-robot inference recipes.
+- [moojink/openvla-oft](https://github.com/moojink/openvla-oft) - optimised open fine-tuning and inference for OpenVLA.
+- [Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi) - open training and serving code for pi0 and related robot policies.
+- [NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T) - open humanoid policy model, finetuning and inference examples.
+- [octo-models/octo](https://github.com/octo-models/octo) - open generalist policy training and inference code.
+- [tonyzhaozh/aloha](https://github.com/tonyzhaozh/aloha) - open bimanual teleoperation data-collection platform.
+- [wuphilipp/gello_software](https://github.com/wuphilipp/gello_software) - open leader-arm teleoperation for collecting VLA demonstrations.
+- [real-stanford/universal_manipulation_interface](https://github.com/real-stanford/universal_manipulation_interface) - open UMI data collection and policy deployment stack.
+- [TX-Leo/HumanEgo](https://github.com/TX-Leo/HumanEgo) - open human-video-to-policy training framework.
+
 ## 2. Egocentric (first-person) human data
 
 The idea is that people wearing a camera can collect manipulation data anywhere, without a robot, and a robot policy can then learn from it.
@@ -146,6 +159,17 @@ Intel's toolkit for optimising and running models on CPUs, integrated GPUs and N
 
 ### Hardware description tools
 To go beyond model compilers and design your own FPGA logic, study [YosysHQ/yosys](https://github.com/YosysHQ/yosys) (open synthesis), [SpinalHDL/SpinalHDL](https://github.com/SpinalHDL/SpinalHDL) and [chipsalliance/chisel](https://github.com/chipsalliance/chisel) (hardware description in Scala), and [enjoy-digital/litex](https://github.com/enjoy-digital/litex) (building systems on a chip).
+
+### Courses and open edge-AI examples
+
+- [AMD Adaptive Computing & AI course materials](https://github.com/Xilinx) - open examples for DPU, Kria, PYNQ and FPGA deployment.
+- [TensorFlow Lite Micro](https://github.com/tensorflow/tflite-micro) - open examples for vision and sensor models on microcontrollers.
+- [tinyML and edge machine learning course](https://github.com/mit-han-lab) - open teaching examples for model compression and efficient deployment.
+- [Jetson AI Lab](https://www.jetson-ai-lab.com/) - open tutorials and reference containers for vision models on Jetson.
+- [OpenVINO notebooks](https://github.com/openvinotoolkit/openvino_notebooks) - open, executable notebooks for CPU, GPU and NPU inference.
+- [Luxonis depthai examples](https://github.com/luxonis/depthai-experiments) - open edge perception examples that run neural networks on an OAK camera.
+- [onnxruntime examples](https://github.com/microsoft/onnxruntime-inference-examples) - open deployment examples across desktop and edge runtimes.
+- [RISC-V / TinyML examples](https://github.com/tinymlgen/tinymlgen) - open experiments for generating small embedded inference code.
 
 Starter boards include the AMD Kria KV260 and the PYNQ-Z2. A Turku University thesis comparing the KV260 with a Jetson Nano on mobile-robot tasks found the Jetson faster on one test model and easier to deploy, so treat FPGAs as the choice when you need fixed latency or custom logic, not as an automatic upgrade.
 

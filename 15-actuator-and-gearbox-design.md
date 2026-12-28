@@ -12,6 +12,28 @@ Planetary gearboxes are compact and common. Cycloidal drives give high torque de
 
 ## Open-source actuators you can build
 
+### Courses and reading lists
+
+- [MIT 6.832 Underactuated Robotics](https://underactuated.csail.mit.edu/) - dynamics, transmission effects, motor limits and force control.
+- [Modern Robotics: Mechanics, Planning, and Control](https://modernrobotics.org/) - actuator torque, kinematics and dynamics from first principles.
+- [SimpleFOC documentation](https://docs.simplefoc.com/) - open course-like guides for FOC motor control and tuning.
+
+### Open 3D-printable actuators
+
+- [G-Levine/OpenTorque-Actuator](https://github.com/G-Levine/OpenTorque-Actuator) - MIT-style quasi-direct-drive actuator with 3D-printed structure and documented build.
+- [bbokser/sprydrive](https://github.com/bbokser/sprydrive) - low-cost 3D-printed QDD actuator with motor, gearbox and housing files.
+- [AaedMusa/OpenQDD](https://github.com/AaedMusa/OpenQDD) - compact cycloidal or planetary 3D-printed QDD prototypes.
+- [open-dynamic-robot-initiative/open_robot_actuator_hardware](https://github.com/open-dynamic-robot-initiative/open_robot_actuator_hardware) - open actuator mechanisms and hardware used by research robots.
+
+### Open-source tendon-driven hands
+
+Tendon hands route actuated cable reels to one or more joints per finger. The hand is usually 3D-printable, while the motors and motor controllers may remain external.
+
+- [TheRobotStudio/HOPEJr](https://github.com/TheRobotStudio/HOPEJr) - open DIY humanoid with a 3D-printable dexterous hand and tendon or cable-driven finger mechanisms.
+- [pollen-robotics/AmazingHand](https://github.com/pollen-robotics/AmazingHand) - open 8-degree-of-freedom 3D-printable robotic hand, with CAD and motor control.
+- [leap-hand/LEAP_Hand_API](https://github.com/leap-hand/LEAP_Hand_API) - low-cost, 3D-printable four-finger LEAP Hand API; it is useful as a compact alternative to tendon routing.
+- [real-stanford/universal_manipulation_interface](https://github.com/real-stanford/universal_manipulation_interface) - open 3D-printed handheld gripper and tendon-friendly collection hardware, not a complete dexterous hand.
+
 ### [G-Levine/OpenTorque-Actuator](https://github.com/G-Levine/OpenTorque-Actuator)
 An open implementation of the MIT-style QDD scheme with 3D-printable parts. The project page says the latest version weighs 1150 g and gives 80 N·m peak torque (search-confirmed).
 
